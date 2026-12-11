@@ -55,7 +55,7 @@ class About_me:
     f"{"\n".join([f"- 🌱 I'm currently attempting a {degree}" for degree in self.degrees_in_progress])}\n" + \
     f"- ⌚ I have been a member since {self.member_since.date()}\n" + \
     f"{"\n".join([f"- 💻 I know {know}" for know in self.known])}\n" + \
-    f"{"\n".join([f"- 💻 I'm learning {learn}, this i currently '{state.value}'" for learn, state in self.learning])}\n"
+    f"{"\n".join([f"- 💻 I'm learning {learn}, this is currently '{state.value}'" for learn, state in self.learning])}\n"
   
   def __str__(self) -> str:
     return self.__repr__()
